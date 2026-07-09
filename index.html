@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Login & Signup</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container" id="container">
+
+    <!-- Sign In -->
+    <div class="form-box sign-in">
+        <h1>Sign In</h1>
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <p>Forgot your password?</p>
+        <button>Sign In</button>
+    </div>
+
+    <!-- Sign Up -->
+    <div class="form-box sign-up">
+        <h1>Create Account</h1>
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <button>Sign Up</button>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay">
+        <div class="overlay-content" id="text">
+            <h1>Hello, Friend!</h1>
+            <p>Enter your personal details and start journey with us</p>
+            <button onclick="toggleForm()">SIGN UP</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
